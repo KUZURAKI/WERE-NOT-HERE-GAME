@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 32" fill="none">
+  <defs>
+    <g id="scroll" stroke="#e62626" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 16C12 16 18 7 30 9c10 2 15 16 26 14 8-1 14-8 24-7"/>
+      <path d="M80 16C67 8 63 3 55 5c-10 2-13 13-7 17 5 3 12-1 11-6-1-4-7-5-8-1"/>
+      <path d="M30 9c-9-5-17 1-15 9 1 5 8 7 12 3 3-3 1-8-3-7"/>
+      <path d="M4 16c7 3 13 10 22 10 8 0 12-4 14-9M65 20c-5 5-10 8-17 8-6 0-10-4-10-8"/>
+      <path d="M30 10c0-6 4-8 11-8-4 3-1 7-5 10M38 15c5-4 10-3 13 1-5 0-7 4-13-1M67 11c0-6 4-8 8-8-2 5 1 8-5 10M9 18c0 5 4 8 11 9-4-3-4-6-11-9" fill="#400707"/>
+      <path d="M60 26c4-3 7-4 12-3-3 4-7 5-12 3" fill="#400707"/>
+    </g>
+  </defs>
+  <use href="#scroll"/>
+  <use href="#scroll" transform="translate(160 0) scale(-1 1)"/>
+  <g stroke="#f02b2b" stroke-width="1" stroke-linejoin="round" fill="#370404">
+    <path d="M80 3c-6 6-7 10 0 13 7-3 6-7 0-13ZM80 29c-6-6-7-10 0-13 7 3 6 7 0 13Z"/>
+    <path d="M69 16c4-5 7-5 11 0-4 5-7 5-11 0Zm22 0c-4-5-7-5-11 0 4 5 7 5 11 0Z"/>
+    <circle cx="80" cy="16" r="2.3" fill="#f02b2b"/>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 import type { MenuButtonsStartGame } from "./Menu.type";
 
-export const menuTitile = "НАС ЗДЕСЬ НЕТ";
+export const menuTitile = "НАС - ЗДЕСЬ\nНЕТ";
 
 export const menuButtonsStartGame: MenuButtonsStartGame = (hasSave) => [
   {
@@ -19,3 +19,5 @@ export const menuButtonsStartGame: MenuButtonsStartGame = (hasSave) => [
     title: "Закрыть игру",
   },
 ];
+
+export const imgBg = "/menu/background.png";

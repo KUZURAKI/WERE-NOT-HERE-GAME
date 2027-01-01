@@ -9,8 +9,8 @@
 
   --text-color: #fff;
 
-  --max-width: 1440px;
-  --min-width: 320px;
+  --max-width: 1080px;
+  --min-width: 1080px;
   --gutter: 10px;
 
   --transition: 0.3s ease-in-out;
@@ -28,4 +28,15 @@ body {
   max-width: var(--max-width);
   margin: 0 auto;
   padding: 0 var(--gutter);
+}
+
+button {
+  padding: 15px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font: inherit;
+  background-color: var(--text-color);
+  color: var(--bg-color);
+  transition: var(--transition);
 }
