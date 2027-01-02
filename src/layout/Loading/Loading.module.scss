@@ -1,0 +1,36 @@
+.loading {
+  > .container {
+    > div {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 80px;
+      height: 80px;
+
+      > p {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        font-size: 14px;
+        font-variant-numeric: tabular-nums;
+      }
+
+      > img {
+        display: block;
+        width: 80px;
+        height: 80px;
+        animation: loadingRotate 2s linear infinite;
+
+        @keyframes loadingRotate {
+          0% {
+            transform: rotate(0deg);
+          }
+          100% {
+            transform: rotate(360deg);
+          }
+        }
+      }
+    }
+  }
+}

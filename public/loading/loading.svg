@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="rift" x1="25" y1="97" x2="105" y2="22" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6e0804" stop-opacity=".35"/>
+      <stop offset=".35" stop-color="#b81b0b"/>
+      <stop offset=".72" stop-color="#ff310f"/>
+      <stop offset="1" stop-color="#ffb087"/>
+    </linearGradient>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <path id="ring" d="M92 25 86 21 78 19 70 17 61 18 53 17 44 20 36 24 29 30 25 37 21 44 18 53 18 61 17 70 20 79 24 86 29 94 36 100 44 105 53 108 62 110 70 109 79 108 87 104 94 99 100 92 105 84 108 75 110 66 109 57 106 48"/>
+  </defs>
+  <use href="#ring" stroke="#e82a0e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity=".48" filter="url(#glow)"/>
+  <use href="#ring" stroke="#5b0d08" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <use href="#ring" stroke="url(#rift)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M92 25 86 21 78 19 70 17 61 18 M100 92 105 84 108 75 110 66 109 57" stroke="#ffb177" stroke-width=".8" stroke-linecap="round" opacity=".9"/>
+  <path d="m44 20 2-4 3 2m-29 61-4 3 2 4m52 23 3 4 5-2" stroke="#f83715" stroke-width=".8" stroke-linecap="round" opacity=".7"/>
+</svg>
