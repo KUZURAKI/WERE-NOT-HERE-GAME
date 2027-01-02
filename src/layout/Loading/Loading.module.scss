@@ -1,21 +1,52 @@
 .loading {
+  &[data-leaving="true"] {
+    animation: loadingExit var(--loading-fade-duration) ease-in-out both;
+
+    @keyframes loadingExit {
+      0% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+      }
+    }
+  }
+
   > .container {
     > div {
       position: fixed;
-      right: 20px;
       bottom: 20px;
-      width: 80px;
       height: 80px;
       animation: loadingReveal 0.6s ease-out both;
+    }
 
-      @keyframes loadingReveal {
-        0% {
-          opacity: 0;
-        }
-        100% {
-          opacity: 1;
-        }
+    @keyframes loadingReveal {
+      0% {
+        opacity: 0;
       }
+      100% {
+        opacity: 1;
+      }
+    }
+
+    > .dialog {
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 220px);
+      display: grid;
+      place-content: center;
+      justify-items: center;
+      gap: 4px;
+      text-align: center;
+
+      > p {
+        font-size: 18px;
+      }
+    }
+
+    > .progress {
+      right: 20px;
+      width: 80px;
 
       > p {
         position: absolute;
