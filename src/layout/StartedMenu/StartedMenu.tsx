@@ -1,12 +1,28 @@
-import { imgBg, startedMenuButtonsStartGame, startedMenuTitle, videoBg } from "./StartedMenu.data";
-import { useStartedMenuAmbient } from "./StartedMenu.logic";
+import {
+  imgBg,
+  startedMenuButtonsStartGame,
+  startedMenuTitle,
+  videoBg,
+} from "./StartedMenu.data";
+import { useStartedMenu } from "./StartedMenu.logic";
 import style from "./StartedMenu.module.scss";
 
 const StartedMenu = () => {
-  const videoRef = useStartedMenuAmbient();
+  const {
+    videoRef,
+    sectionRef,
+    sceneRef,
+    isStarting,
+    startTransition,
+    finishTransition,
+  } = useStartedMenu();
 
   return (
-    <section className={style.startedMenu}>
+    <section
+      ref={sectionRef}
+      className={style.startedMenu}
+      data-starting={isStarting}
+    >
       <div className={`container ${style.container}`}>
         <div className={style.itemsStartedMenu}>
           <div>
@@ -39,21 +55,34 @@ const StartedMenu = () => {
           </div>
           <div>
             {startedMenuButtonsStartGame(false).map(({ value, title }) => (
-              <button key={value} type="button" value={value}>
+              <button
+                key={value}
+                type="button"
+                value={value}
+                disabled={isStarting}
+                onClick={() => startTransition(value)}
+              >
                 {title}
               </button>
             ))}
           </div>
         </div>
       </div>
-      <video
-        ref={videoRef}
-        src={videoBg}
-        poster={imgBg}
-        autoPlay
-        muted
-        loop
-        playsInline
+      <div ref={sceneRef} className={style.scene}>
+        <video
+          ref={videoRef}
+          src={videoBg}
+          poster={imgBg}
+          autoPlay
+          muted
+          loop
+          playsInline
+          aria-hidden="true"
+        />
+      </div>
+      <div
+        className={style.blackout}
+        onTransitionEnd={finishTransition}
         aria-hidden="true"
       />
     </section>

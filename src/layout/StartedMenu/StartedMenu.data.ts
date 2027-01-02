@@ -2,7 +2,9 @@ import type { StartedMenuButtonsStartGame } from "./StartedMenu.type";
 
 export const startedMenuTitle = "НАС - ЗДЕСЬ\nНЕТ";
 
-export const startedMenuButtonsStartGame: StartedMenuButtonsStartGame = (hasSave) => [
+export const startedMenuButtonsStartGame: StartedMenuButtonsStartGame = (
+  hasSave,
+) => [
   {
     value: hasSave ? "next" : "start",
     icon: "",
@@ -26,3 +28,4 @@ export const videoBg = "/started-menu/background.mp4";
 export const ambientBg = "/started-menu/ambient.wav";
 export const ambientVolume = 10;
 export const ambientFadeDuration = 3;
+export const ambientHoldDuration = 3;
