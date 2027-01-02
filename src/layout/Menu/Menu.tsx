@@ -1,7 +1,10 @@
-import { imgBg, menuButtonsStartGame, menuTitile } from "./Menu.data";
+import { imgBg, menuButtonsStartGame, menuTitile, videoBg } from "./Menu.data";
+import { useMenuAmbient } from "./Menu.logic";
 import style from "./Menu.module.scss";
 
 const Menu = () => {
+  const videoRef = useMenuAmbient();
+
   return (
     <section className={style.menu}>
       <div className={`container ${style.container}`}>
@@ -10,15 +13,26 @@ const Menu = () => {
             <h1 aria-label={menuTitile.replaceAll("\n", " ")}>
               {menuTitile.split("\n").map((line, index) => (
                 <span key={line}>
-                  {index === 0 && line.length > 1 ? (
-                    <>
-                      <span>{line.slice(0, 1)}</span>
-                      {line.slice(1, -1)}
-                      <span>{line.slice(-1)}</span>
-                    </>
-                  ) : (
-                    line
-                  )}
+                  {index === 0
+                    ? line.split(" ").map((word, wordIndex, words) => (
+                        <span key={wordIndex}>
+                          {wordIndex === 0 ? (
+                            <>
+                              <span>{word.slice(0, 1)}</span>
+                              {word.slice(1)}
+                            </>
+                          ) : wordIndex === words.length - 1 ? (
+                            <>
+                              {word.slice(0, -1)}
+                              <span>{word.slice(-1)}</span>
+                            </>
+                          ) : (
+                            word
+                          )}
+                          {wordIndex < words.length - 1 && " "}
+                        </span>
+                      ))
+                    : line}
                 </span>
               ))}
             </h1>
@@ -32,7 +46,16 @@ const Menu = () => {
           </div>
         </div>
       </div>
-      <img src={imgBg} />
+      <video
+        ref={videoRef}
+        src={videoBg}
+        poster={imgBg}
+        autoPlay
+        muted
+        loop
+        playsInline
+        aria-hidden="true"
+      />
     </section>
   );
 };

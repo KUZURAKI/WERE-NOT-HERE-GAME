@@ -21,3 +21,8 @@ export const menuButtonsStartGame: MenuButtonsStartGame = (hasSave) => [
 ];
 
 export const imgBg = "/menu/background.png";
+export const videoBg = "/menu/background.mp4";
+
+export const ambientBg = "/menu/ambient.wav";
+export const ambientVolume = 10;
+export const ambientFadeDuration = 3;
