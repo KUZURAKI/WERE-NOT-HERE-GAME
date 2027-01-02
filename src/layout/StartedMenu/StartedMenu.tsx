@@ -1,17 +1,17 @@
-import { imgBg, menuButtonsStartGame, menuTitile, videoBg } from "./Menu.data";
-import { useMenuAmbient } from "./Menu.logic";
-import style from "./Menu.module.scss";
+import { imgBg, startedMenuButtonsStartGame, startedMenuTitle, videoBg } from "./StartedMenu.data";
+import { useStartedMenuAmbient } from "./StartedMenu.logic";
+import style from "./StartedMenu.module.scss";
 
-const Menu = () => {
-  const videoRef = useMenuAmbient();
+const StartedMenu = () => {
+  const videoRef = useStartedMenuAmbient();
 
   return (
-    <section className={style.menu}>
+    <section className={style.startedMenu}>
       <div className={`container ${style.container}`}>
-        <div className={style.itemsMenu}>
+        <div className={style.itemsStartedMenu}>
           <div>
-            <h1 aria-label={menuTitile.replaceAll("\n", " ")}>
-              {menuTitile.split("\n").map((line, index) => (
+            <h1 aria-label={startedMenuTitle.replaceAll("\n", " ")}>
+              {startedMenuTitle.split("\n").map((line, index) => (
                 <span key={line}>
                   {index === 0
                     ? line.split(" ").map((word, wordIndex, words) => (
@@ -38,7 +38,7 @@ const Menu = () => {
             </h1>
           </div>
           <div>
-            {menuButtonsStartGame(false).map(({ value, title }) => (
+            {startedMenuButtonsStartGame(false).map(({ value, title }) => (
               <button key={value} type="button" value={value}>
                 {title}
               </button>
@@ -60,4 +60,4 @@ const Menu = () => {
   );
 };
 
-export default Menu;
+export default StartedMenu;

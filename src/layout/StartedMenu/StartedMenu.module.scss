@@ -1,4 +1,4 @@
-.menu {
+.startedMenu {
   > .container {
     position: relative;
     z-index: 1;
@@ -7,7 +7,7 @@
     height: 100vh;
     align-items: center;
 
-    > .itemsMenu {
+    > .itemsStartedMenu {
       display: flex;
       flex-direction: column;
       gap: 75px;
@@ -34,7 +34,7 @@
           > span:last-child::after {
             content: "";
             height: 30px;
-            background: url("/menu/Menu.ornament.svg") repeat-x center / auto 100%;
+            background: url("/started-menu/StartedMenu.ornament.svg") repeat-x center / auto 100%;
           }
 
           &::before {

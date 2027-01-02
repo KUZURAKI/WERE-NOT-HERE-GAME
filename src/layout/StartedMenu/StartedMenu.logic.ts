@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
-import { ambientBg, ambientFadeDuration, ambientVolume } from "./Menu.data";
+import { ambientBg, ambientFadeDuration, ambientVolume } from "./StartedMenu.data";
 
-export const useMenuAmbient = () => {
+export const useStartedMenuAmbient = () => {
   const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {

@@ -1,9 +1,9 @@
-import Menu from "./layout/Menu/Menu";
+import StartedMenu from "./layout/StartedMenu/StartedMenu";
 
 function App() {
   return (
     <>
-      <Menu />
+      <StartedMenu />
     </>
   );
 }
